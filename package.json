@@ -10,12 +10,12 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "@fontsource/dm-mono": "^5.2.7",
-    "@fontsource/rajdhani": "^5.2.7",
-    "three": "^0.180.0"
+    "@fontsource-variable/readex-pro": "^6.0.1",
+    "@fontsource/lalezar": "^6.0.1",
+    "three": "^0.188.0"
   },
   "devDependencies": {
-    "@types/three": "^0.180.0",
+    "@types/three": "^0.188.0",
     "typescript": "^5.9.2",
     "vite": "^7.1.7"
   }

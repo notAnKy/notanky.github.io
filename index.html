@@ -2,13 +2,42 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#071018" />
-    <meta name="description" content="Drive through Mohamed Ali Jemmali's interactive build world: software, computer vision, games, and experiments." />
-    <title>Mohamed Ali Jemmali — Build World</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mohamed Ali Jemmali</title>
+    <meta name="description" content="Drive a taxi around a small planet and visit my projects: Windows apps, security tools, games and websites." />
+    <meta name="theme-color" content="#1593ff" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://notanky.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://notanky.github.io/" />
+    <meta property="og:title" content="Mohamed Ali Jemmali" />
+    <meta property="og:description" content="Drive a taxi around a small planet and visit my projects." />
+    <meta property="og:image" content="https://notanky.github.io/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
-    <div id="app"></div>
+    <canvas id="world" aria-label="A small planet with a taxi. Use the list of places to visit projects."></canvas>
+    <h1 id="name">Mohamed Ali<br />Jemmali</h1>
+    <nav id="route" aria-label="Places">
+      <button id="where" type="button" aria-expanded="false" aria-controls="stops">Where to?</button>
+      <ol id="stops"></ol>
+    </nav>
+    <div id="tools">
+      <button id="sound" type="button" aria-pressed="false">Sound off</button>
+      <button id="all" type="button">Simple list</button>
+    </div>
+    <section id="card" aria-live="polite" inert></section>
+    <p id="hint"></p>
+    <button id="jump" type="button">Jump</button>
+    <main id="list" hidden>
+      <header>
+        <p class="who">Mohamed Ali Jemmali</p>
+        <p>Cybersecurity engineering student from Mahdia, Tunisia. I make Windows apps, security tools, games and websites.</p>
+        <button id="back" type="button">Back to the planet</button>
+      </header>
+      <div id="projects"></div>
+    </main>
+    <noscript><p class="nojs">This page needs JavaScript. My projects are also at <a href="https://mohamed-ali-portfolio-omega.vercel.app/">my classic portfolio</a>.</p></noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
